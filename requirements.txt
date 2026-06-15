@@ -1,0 +1,26 @@
+# ============================================================
+#  requirements.txt
+#  Install all dependencies by running:
+#
+#     pip install -r requirements.txt
+#
+#  Or install individually:
+#     pip install numpy
+#     pip install pyaudio
+#
+#  NOTE: tkinter is built into Python — no install needed!
+# ============================================================
+
+numpy
+pyaudio
+
+
+# ── IF pyaudio FAILS TO INSTALL ON WINDOWS ──────────────────
+# Run this instead:
+#   pip install pipwin
+#   pipwin install pyaudio
+#
+# On Mac:
+#   brew install portaudio
+#   pip install pyaudio
+# ============================================================
